@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhiya Murugan | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ===== PROFESSIONAL DARK PORTFOLIO THEME ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #020617 0%,
+        #0f172a 35%,
+        #1e293b 100%
+    );
+    color:#f8fafc;
+    transition:0.4s;
+}
+
+header{
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #1e293b
+    );
+    color:white;
+    padding:20px 10%;
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:#e2e8f0;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 0;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:3.5rem;
+    color:#ffffff;
+}
+
+.hero-text h2{
+    color:#38bdf8;
+    margin:15px 0;
+}
+
+.hero-text p{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.hero img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,0.4);
+}
+
+.btn{
+    background:#38bdf8;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    background:#0ea5e9;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.title{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.stat,
+.skill,
+.project,
+.certificate{
+    background:rgba(30,41,59,0.8);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(56,189,248,0.15);
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.stat:hover,
+.skill:hover,
+.project:hover,
+.certificate:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(56,189,248,0.2);
+}
+
+.counter{
+    font-size:2rem;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+.progress{
+    width:100%;
+    background:#334155;
+    height:20px;
+    border-radius:20px;
+    margin-top:10px;
+    overflow:hidden;
+}
+
+.bar{
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        #38bdf8,
+        #0ea5e9
+    );
+    width:0%;
+    border-radius:20px;
+    transition:2s;
+}
+
+.timeline{
+    border-left:4px solid #38bdf8;
+    padding-left:20px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+    color:#cbd5e1;
+}
+
+footer{
+    background:#020617;
+    color:#94a3b8;
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #1e293b;
+}
+
+.toggle{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#38bdf8;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:50%;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(56,189,248,0.4);
+}
+
+@media(max-width:768px){
+    .hero{
+        text-align:center;
+    }
+
+    .hero img{
+        margin-top:30px;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="darkMode()">🌙</button>
+
+<header>
+
+<div class="navbar">
+    <h2>Portfolio</h2>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+    </ul>
+</div>
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h1>Santhiya Murugan</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+Engineering Student passionate about Data Science,
+Full Stack Development, Cloud Computing,
+UI/UX Design and Generative AI.
+</p>
+
+<a class="btn" href="C:\Users\janagiraman\OneDrive\Documents\RESUME_MY.pdf">Download Resume</a>
+
+<div class="social" style="margin-top:20px;">
+<a href="https://www.linkedin.com/in/santhiya-murugan-910a56301">LinkedIn</a>
+<a href="https://github.com/Santhiyamurugan02">GitHub</a>
+<a href="santhiyamurugan2116@gmail.com">Email</a>
+</div>
+
+</div>
+
+<div class="hero-img">
+<img src="C:\Users\janagiraman\OneDrive\Documents\sanprofile.jpeg" alt="Profile">
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title">Portfolio Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<div class="counter" data-target="6">0</div>
+<p>Skills</p>
+</div>
+
+<div class="stat">
+<div class="counter" data-target="4">0</div>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<div class="counter" data-target="4">0</div>
+<p>Internships</p>
+</div>
+
+<div class="stat">
+<div class="counter" data-target="10">0</div>
+<p>Certificates</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<p style="text-align:center;line-height:2;">
+A dedicated engineering student with practical experience
+in Data Science, Cloud Computing, Full Stack Development,
+UI/UX Design, and Generative AI, passionate about building
+innovative and scalable technology solutions.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Python</h3>
+<div class="progress"><div class="bar" data-width="90%"></div></div>
+</div>
+
+<div class="skill">
+<h3>C++</h3>
+<div class="progress"><div class="bar" data-width="85%"></div></div>
+</div>
+
+<div class="skill">
+<h3>Java</h3>
+<div class="progress"><div class="bar" data-width="88%"></div></div>
+</div>
+
+<div class="skill">
+<h3>UI/UX Design</h3>
+<div class="progress"><div class="bar" data-width="90%"></div></div>
+</div>
+
+<div class="skill">
+<h3>Full Stack Development</h3>
+<div class="progress"><div class="bar" data-width="85%"></div></div>
+</div>
+
+<div class="skill">
+<h3>Data Science</h3>
+<div class="progress"><div class="bar" data-width="88%"></div></div>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Airline Reservation System</h3>
+<p>Developed a reservation management system with booking, cancellation and seat allocation features.</p>
+</div>
+
+<div class="card">
+<h3>Notification Optimizer</h3>
+<p>Built an intelligent notification prioritization and filtering system.</p>
+</div>
+
+<div class="card">
+<h3>Stock Market Prediction & Analysis</h3>
+<p>Developed machine learning models to analyze and predict market trends.</p>
+</div>
+
+<div class="card">
+<h3>Smart Elephant Detection System</h3>
+<p>Implemented AI-based wildlife detection and alert mechanisms.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="internships">
+
+<h2 class="title">Internships</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Cloud Computing Intern</h3>
+<p>Worked on cloud deployment and infrastructure services.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Data Science Intern</h3>
+<p>Performed data analysis, preprocessing and machine learning.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Generative AI Intern</h3>
+<p>Worked with LLMs and AI-powered applications.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Full Stack Development Intern</h3>
+<p>Developed web applications using Java and Python.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2 class="title">Certifications</h2>
+
+<div class="cards">
+
+<div class="card">Digital 101 - FutureSkills Prime</div>
+<div class="card">Data Science for Engineers - NPTEL</div>
+<div class="card">Cloud Computing Internship</div>
+<div class="card">Generative AI Internship</div>
+<div class="card">Full Stack Development Internship</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Santhiya Murugan | Professional Portfolio</p>
+</footer>
+
+<script>
+const roles=[
+"Data Scientist",
+"Full Stack Developer",
+"UI/UX Designer",
+"Cloud Enthusiast",
+"Generative AI Learner"
+];
+
+let i=0,j=0,deleting=false;
+
+function type(){
+    let word=roles[i];
+
+    if(!deleting){
+        document.getElementById("typing").innerHTML=
+        word.substring(0,j++);
+    }else{
+        document.getElementById("typing").innerHTML=
+        word.substring(0,j--);
+    }
+
+    if(j==word.length+1){
+        deleting=true;
+        setTimeout(type,1000);
+        return;
+    }
+
+    if(j==0 && deleting){
+        deleting=false;
+        i=(i+1)%roles.length;
+    }
+
+    setTimeout(type,deleting?50:100);
+}
+type();
+
+document.querySelectorAll('.bar').forEach(bar=>{
+    setTimeout(()=>{
+        bar.style.width=bar.dataset.width;
+    },500);
+});
+
+document.querySelectorAll('.counter').forEach(counter=>{
+    const update=()=>{
+        const target=+counter.dataset.target;
+        const count=+counter.innerText;
+
+        if(count<target){
+            counter.innerText=Math.ceil(count+target/50);
+            setTimeout(update,30);
+        }
+    };
+    update();
+});
+
+function darkMode(){
+    document.body.classList.toggle('dark');
+}
+</script>
+
+</body>
+</html>
